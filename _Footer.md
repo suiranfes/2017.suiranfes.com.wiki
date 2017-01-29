@@ -1,3 +1,5 @@
-この文章は平成の次の年号あたりに見られることを想定しています
+この文章は平成の次の年号あたりに見られることを想定しています。
+
+ちなみに執筆時点でのスタンダードな言語はHTML5とCSS3、javascriptです。
 
 © 2017 the 65th Suiran Festival Web Part / tamaina
