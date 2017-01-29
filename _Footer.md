@@ -2,6 +2,6 @@
 
 ちなみに執筆時点でのスタンダードな言語はHTML5とCSS3、javascriptです。
 
-github pagesの機能でdocsを公開しています。
+github pagesの機能でdocsをサイトとして公開しています。
 
 © 2017 the 65th Suiran Festival Web Part / tamaina
